@@ -1,3 +1,5 @@
+> **Moved.** This package now lives in [mirafive/sdk-js](https://github.com/mirafive/sdk-js/tree/main/packages/protocol). This repository is archived: open issues and pull requests there.
+
 # @mirafive/protocol
 
 The MIRA FIVE wire format and the helpers every MIRA FIVE SDK shares: event and batch types,
